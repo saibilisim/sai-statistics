@@ -8,32 +8,44 @@
         "tr": [
           "Doğrusal Regresyon'a \"Klasik varsayım testleri\" seçeneği eklendi: artıkların normalliği, çoklu doğrusal bağlantı (VIF), değişen varyans ve otokorelasyon tek tabloda, her biri için \"sağlandı / sağlanmadı\" kararıyla geliyor.",
           "Pearson korelasyon tablosu ve Güvenilirlik Analizi'nin Madde-Toplam İstatistikleri artık r tablosu değerini (r'nin kritik değeri) dipnotta veriyor; madde geçerliğini değerlendirmek için tabloya bakmanız gerekmiyor.",
-          "Korelasyon tablosunda ** ve * işaretlerinin anlamı (0,01 ve 0,05 düzeyinde anlamlı) artık tablonun altında yazıyor."
+          "Korelasyon tablosunda ** ve * işaretlerinin anlamı (0,01 ve 0,05 düzeyinde anlamlı) artık tablonun altında yazıyor.",
+          "Hesabınıza artık Apple ile de giriş yapabilirsiniz; giriş penceresinde Google'ın altında \"Apple ile giriş yap\" düğmesi var. Hesap silerken kimliğinizi Apple ile de doğrulayabilirsiniz.",
+          "Mac App Store sürümünde AI kredisi doğrudan uygulama içinden, Apple hesabınızla satın alınabiliyor; fiyatlar App Store'un yerel para biriminde gösteriliyor."
         ],
         "en": [
           "Linear Regression adds a \"Classical assumption tests\" option: normality of residuals, multicollinearity (VIF), heteroskedasticity and autocorrelation in one table, each with a clear \"met / not met\" decision.",
           "The Pearson correlation table and Reliability Analysis's Item-Total Statistics now give the r table value (critical r) in a footnote, so judging item validity no longer needs a printed table.",
-          "The correlation table now explains its ** and * marks (significant at the 0.01 and 0.05 levels) below the table."
+          "The correlation table now explains its ** and * marks (significant at the 0.01 and 0.05 levels) below the table.",
+          "You can now sign in with Apple: the login window has a \"Sign in with Apple\" button under Google, and deleting your account can be confirmed with Apple too.",
+          "In the Mac App Store version, AI credits can be bought right inside the app with your Apple account, with prices shown in your App Store currency."
         ],
         "es": [
           "La Regresión lineal añade la opción \"Pruebas de supuestos clásicos\": normalidad de los residuos, multicolinealidad (VIF), heterocedasticidad y autocorrelación en una sola tabla, cada una con la decisión \"cumplido / no cumplido\".",
           "La tabla de correlaciones de Pearson y las Estadísticas total-elemento del Análisis de fiabilidad indican ahora el valor de la tabla r (r crítico) en una nota, sin necesidad de consultar una tabla impresa.",
-          "La tabla de correlaciones explica ahora debajo de la tabla sus marcas ** y * (significativa en los niveles 0,01 y 0,05)."
+          "La tabla de correlaciones explica ahora debajo de la tabla sus marcas ** y * (significativa en los niveles 0,01 y 0,05).",
+          "Ahora puede iniciar sesión con Apple: la ventana de inicio de sesión tiene un botón \"Iniciar sesión con Apple\" debajo de Google, y la eliminación de la cuenta también se puede confirmar con Apple.",
+          "En la versión de la Mac App Store, los créditos de IA se pueden comprar dentro de la aplicación con su cuenta de Apple, con los precios en la moneda de su App Store."
         ],
         "fr": [
           "La Régression linéaire ajoute l'option « Tests des hypothèses classiques » : normalité des résidus, multicolinéarité (VIF), hétéroscédasticité et autocorrélation dans un seul tableau, chacune avec la décision « vérifiée / non vérifiée ».",
           "Le tableau des corrélations de Pearson et les Statistiques item-total de l'Analyse de fiabilité indiquent désormais la valeur de la table de r (r critique) en note, sans consulter de table imprimée.",
-          "Le tableau des corrélations explique désormais sous le tableau ses marques ** et * (significative aux niveaux 0,01 et 0,05)."
+          "Le tableau des corrélations explique désormais sous le tableau ses marques ** et * (significative aux niveaux 0,01 et 0,05).",
+          "Vous pouvez désormais vous connecter avec Apple : la fenêtre de connexion propose un bouton « Se connecter avec Apple » sous Google, et la suppression du compte peut aussi être confirmée avec Apple.",
+          "Dans la version Mac App Store, les crédits d'IA s'achètent directement dans l'application avec votre compte Apple, aux prix affichés dans la devise de votre App Store."
         ],
         "pt": [
           "A Regressão linear ganha a opção \"Testes de pressupostos clássicos\": normalidade dos resíduos, multicolinearidade (VIF), heterocedasticidade e autocorrelação numa única tabela, cada uma com a decisão \"atendido / não atendido\".",
           "A tabela de correlações de Pearson e as Estatísticas item-total da Análise de confiabilidade mostram agora o valor da tabela r (r crítico) numa nota, sem precisar de consultar uma tabela impressa.",
-          "A tabela de correlações explica agora abaixo da tabela as marcas ** e * (significativa nos níveis 0,01 e 0,05)."
+          "A tabela de correlações explica agora abaixo da tabela as marcas ** e * (significativa nos níveis 0,01 e 0,05).",
+          "Agora pode iniciar sessão com a Apple: a janela de início de sessão tem um botão \"Entrar com a Apple\" abaixo do Google, e a eliminação da conta também pode ser confirmada com a Apple.",
+          "Na versão da Mac App Store, os créditos de IA podem ser comprados dentro da aplicação com a sua conta Apple, com os preços na moeda da sua App Store."
         ],
         "it": [
           "La Regressione lineare aggiunge l'opzione \"Test delle ipotesi classiche\": normalità dei residui, multicollinearità (VIF), eteroschedasticità e autocorrelazione in un'unica tabella, ognuna con la decisione \"soddisfatta / non soddisfatta\".",
           "La tabella delle correlazioni di Pearson e le Statistiche elemento-totale dell'Analisi di affidabilità riportano ora in nota il valore della tavola di r (r critico), senza consultare una tavola stampata.",
-          "La tabella delle correlazioni spiega ora sotto la tabella i segni ** e * (significativa ai livelli 0,01 e 0,05)."
+          "La tabella delle correlazioni spiega ora sotto la tabella i segni ** e * (significativa ai livelli 0,01 e 0,05).",
+          "Ora puoi accedere con Apple: la finestra di accesso ha un pulsante \"Accedi con Apple\" sotto Google, e l'eliminazione dell'account si può confermare anche con Apple.",
+          "Nella versione Mac App Store i crediti IA si acquistano direttamente nell'app con il tuo account Apple, con i prezzi nella valuta del tuo App Store."
         ]
       }
     },
