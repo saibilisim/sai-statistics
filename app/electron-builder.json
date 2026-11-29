@@ -175,6 +175,11 @@
       "!node_modules/@duckdb/node-bindings-win32-x64"
     ]
   },
+  "deb": {
+    "fpm": [
+      "resources/linux/com.saibilisim.saistatistics.metainfo.xml=/usr/share/metainfo/com.saibilisim.saistatistics.metainfo.xml"
+    ]
+  },
   "rpm": {
     "fpm": [
       "--rpm-rpmbuild-define",
@@ -182,7 +187,8 @@
       "--rpm-rpmbuild-define",
       "__spec_rmbuild_pre true",
       "--rpm-rpmbuild-define",
-      "__spec_rmbuild_post true"
+      "__spec_rmbuild_post true",
+      "resources/linux/com.saibilisim.saistatistics.metainfo.xml=/usr/share/metainfo/com.saibilisim.saistatistics.metainfo.xml"
     ]
   },
   "fileAssociations": [
