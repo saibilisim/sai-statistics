@@ -3560,7 +3560,7 @@
       "sees3": "Son propre répertoire de travail — vous pouvez y écrire vos propres fichiers librement.",
       "cautionsTitle": "À garder à l'esprit",
       "caution1": "Les modifications dans la grille / les menus / la syntaxe SPSS n'actualisent pas automatiquement `data` — appelez sai_data().",
-      "caution2": "Les modifications faites dans R ne sont pas écrites dans le jeu de données ouvert ; utilisez sai_commit(df) pour ouvrir un data frame comme nouveau jeu de données.",
+      "caution2": "Les modifications faites dans R ne sont pas écrites dans le jeu de données ouvert ; utilisez sai_commit(data) pour ouvrir un data frame comme nouveau jeu de données.",
       "caution3": "L'état de la session est masqué — redémarrez R et réexécutez tout du début pour garantir la reproductibilité.",
       "caution4": "Une boucle longue ou infinie peut bloquer la session — utilisez Redémarrer pour la récupérer.",
       "start": "Démarrer R",

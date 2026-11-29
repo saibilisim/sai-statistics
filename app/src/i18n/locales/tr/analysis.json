@@ -3560,7 +3560,7 @@
       "sees3": "Kendi çalışma dizini — kendi dosyalarınıza serbestçe yazabilirsiniz.",
       "cautionsTitle": "Dikkat edilecekler",
       "caution1": "Grid / menü / SPSS sözdizimindeki değişiklikler `data`'yı otomatik tazelemez — sai_data() çağırın.",
-      "caution2": "R’daki değişiklikler açık veri setine yazılmaz; bir data frame’i yeni veri seti olarak açmak için sai_commit(df) kullanın.",
+      "caution2": "R’daki değişiklikler açık veri setine yazılmaz; bir data frame’i yeni veri seti olarak açmak için sai_commit(data) kullanın.",
       "caution3": "Oturum durumu gizlidir — tekrarlanabilirlik için R'ı yeniden başlatıp baştan çalıştırın.",
       "caution4": "Uzun veya sonsuz bir döngü oturumu kilitleyebilir — Yeniden Başlat ile kurtarın.",
       "start": "R'ı başlat",

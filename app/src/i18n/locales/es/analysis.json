@@ -3560,7 +3560,7 @@
       "sees3": "Su propio directorio de trabajo — puede escribir libremente en sus propios archivos.",
       "cautionsTitle": "Precauciones",
       "caution1": "Los cambios en la cuadrícula/menú/sintaxis SPSS no actualizan `data` automáticamente — llame a sai_data().",
-      "caution2": "Los cambios en R no se escriben en el conjunto de datos abierto; use sai_commit(df) para abrir un data frame como nuevo conjunto de datos.",
+      "caution2": "Los cambios en R no se escriben en el conjunto de datos abierto; use sai_commit(data) para abrir un data frame como nuevo conjunto de datos.",
       "caution3": "El estado de la sesión es efímero — para reproducibilidad, reinicie R y ejecute todo de nuevo desde el principio.",
       "caution4": "Un bucle largo o infinito puede bloquear la sesión — recupérese con Reiniciar.",
       "start": "Iniciar R",

@@ -603,7 +603,7 @@ export interface TerminalRPkgInstallResult {
   detail?: string
 }
 
-/** sai_commit(df): a data frame waiting to become the new dataset. */
+/** sai_commit(data): a data frame waiting to become the new dataset. */
 export interface TerminalRCommitPayload {
   commitId: string
   name: string

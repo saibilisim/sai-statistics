@@ -3560,7 +3560,7 @@
       "sees3": "Directory di lavoro personale — puoi scrivere liberamente nei tuoi file.",
       "cautionsTitle": "Attenzione",
       "caution1": "Le modifiche nella griglia / nei menu / nella sintassi SPSS non aggiornano automaticamente `data` — chiama sai_data().",
-      "caution2": "Le modifiche in R non vengono scritte nel dataset aperto; usa sai_commit(df) per aprire un data frame come nuovo dataset.",
+      "caution2": "Le modifiche in R non vengono scritte nel dataset aperto; usa sai_commit(data) per aprire un data frame come nuovo dataset.",
       "caution3": "Lo stato della sessione non è persistente — per la riproducibilità, riavvia R ed esegui tutto da capo.",
       "caution4": "Un ciclo lungo o infinito può bloccare la sessione — usa Riavvia per ripristinarla.",
       "start": "Avvia R",

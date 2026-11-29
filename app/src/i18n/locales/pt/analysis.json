@@ -3560,7 +3560,7 @@
       "sees3": "Diretório de trabalho próprio — você pode gravar livremente em seus próprios arquivos.",
       "cautionsTitle": "Pontos de atenção",
       "caution1": "Alterações na grade / menus / sintaxe SPSS não atualizam `data` automaticamente — chame sai_data().",
-      "caution2": "Alterações no R não são gravadas no conjunto de dados aberto; use sai_commit(df) para abrir um data frame como novo conjunto de dados.",
+      "caution2": "Alterações no R não são gravadas no conjunto de dados aberto; use sai_commit(data) para abrir um data frame como novo conjunto de dados.",
       "caution3": "O estado da sessão não é persistido — para reprodutibilidade, reinicie o R e execute tudo novamente.",
       "caution4": "Um loop longo ou infinito pode travar a sessão — recupere-se com Reiniciar.",
       "start": "Iniciar R",

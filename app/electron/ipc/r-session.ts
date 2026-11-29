@@ -230,7 +230,7 @@ function parseMarker(text: string, what: string): unknown {
   }
 }
 
-/** View(df): load the snapshot into a DuckDB temp table, open it in the grid. */
+/** View(data): load the snapshot into a DuckDB temp table, open it in the grid. */
 async function sendView(json: string): Promise<void> {
   const parsed = RConsoleViewMarkerSchema.safeParse(parseMarker(json, 'view'))
   if (!parsed.success || !inSideDir(parsed.data.path)) return
@@ -244,7 +244,7 @@ async function sendView(json: string): Promise<void> {
 }
 
 /**
- * sai_commit(df): park the snapshot and ask the renderer — it runs the same
+ * sai_commit(data): park the snapshot and ask the renderer — it runs the same
  * unsaved-changes guard as File ▸ Import before the open dataset is replaced.
  */
 function offerCommit(json: string): void {

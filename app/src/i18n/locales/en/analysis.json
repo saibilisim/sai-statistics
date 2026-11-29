@@ -3560,7 +3560,7 @@
       "sees3": "Its own working directory — you can write to your own files freely.",
       "cautionsTitle": "Keep in mind",
       "caution1": "Edits in the grid / menus / SPSS syntax don't auto-refresh `data` — call sai_data().",
-      "caution2": "Changes in R are not written to the open dataset; use sai_commit(df) to open a data frame as a new dataset.",
+      "caution2": "Changes in R are not written to the open dataset; use sai_commit(data) to open a data frame as a new dataset.",
       "caution3": "Session state is hidden — restart R and re-run top-to-bottom for reproducibility.",
       "caution4": "A long or infinite loop can lock the session — recover with Restart.",
       "start": "Start R",

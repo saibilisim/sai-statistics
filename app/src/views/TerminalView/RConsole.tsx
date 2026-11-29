@@ -4,7 +4,7 @@
  * RConsole — the Syntax tab's R mode (Faz T2 console + Faz T3 IDE panes).
  *
  *   ┌ toolbar ──────────────────────────────────────────────────────────────┐
- *   │ vars │ [script.R] [View: df ×]   (editor / View() grid)   │ Env      │
+ *   │ vars │ [script.R] [View: df   ×]   (editor / View() grid)   │ Env      │
  *   │      │ ── console ─────────────────────────────────────── │ Plots    │
  *   │      │ streamed output                                     │ Help     │
  *   │      │ [ input ]                                           │          │
@@ -351,7 +351,7 @@ export function RConsole({ modeSwitch, active }: { modeSwitch: React.ReactNode; 
       setEditorOpen(true)
       setEditorTab(view.viewId)
     })
-    // sai_commit(df): same guard as File ▸ Import (Save / Discard / Cancel when
+    // sai_commit(data): same guard as File ▸ Import (Save / Discard / Cancel when
     // the open dataset has unsaved edits), then the data frame becomes the new
     // dataset — marked modified, since it exists nowhere on disk yet.
     const unsubCommit = window.api.on.terminalRCommit(commit => {

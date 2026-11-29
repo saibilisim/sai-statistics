@@ -1,7 +1,7 @@
 // SPDX-FileCopyrightText: 2026 SAI Bilişim
 // SPDX-License-Identifier: AGPL-3.0-only
 /**
- * RViewGrid — read-only grid for `View(df)` from the R console (Faz T3).
+ * RViewGrid — read-only grid for `View(data)` from the R console (Faz T3).
  *
  * AG Grid Community's infinite row model: rows are paged out of the DuckDB
  * temp table Main loaded the snapshot into (`terminal:r:view-rows`), so any
